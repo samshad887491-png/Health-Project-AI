@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Health App Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h1 class="logo">Health<span>Care+</span></h1>
+      <p class="tagline">Wellness Overview</p>
+
+      <nav class="menu">
+        <button class="menu-btn active">🏠 Dashboard</button>
+        <button class="menu-btn">⏰ Medicine Reminder</button>
+        <button class="menu-btn">📊 BMI Tracker</button>
+        <button class="menu-btn">💊 Prescriptions</button>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h2>Welcome Back 👋</h2>
+        <p>Track your medicines and health metrics in one place.</p>
+      </header>
+
+      <section class="cards">
+        <article class="card reminder">
+          <h3>Medicine Reminder</h3>
+          <p>Next dose: <strong>08:00 PM</strong></p>
+          <p>Medicine: Metformin 500mg</p>
+          <button>View Schedule</button>
+        </article>
+
+        <article class="card bmi">
+          <h3>BMI Tracker</h3>
+          <p>Latest BMI: <strong>22.4</strong> (Normal)</p>
+          <p>Last update: 29 Apr 2026</p>
+          <button>Update BMI</button>
+        </article>
+
+        <article class="card stats">
+          <h3>Quick Stats</h3>
+          <ul>
+            <li>Active Prescriptions: <strong>3</strong></li>
+            <li>Today's Reminders: <strong>5</strong></li>
+            <li>BMI Entries: <strong>18</strong></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
