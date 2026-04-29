@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Health App Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <h1 class="brand">Health<span>Care+</span></h1>
+        <p class="subtitle">Smart Health Dashboard</p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Sidebar Navigation">
+        <a class="nav-btn active" href="#overview">🏠 Overview</a>
+        <a class="nav-btn" href="#reminders">⏰ Medicine Reminder</a>
+        <a class="nav-btn" href="#bmi">📊 BMI Tracker</a>
+        <a class="nav-btn" href="#prescriptions">💊 Prescriptions</a>
+      </nav>
+
+      <div class="profile-card">
+        <p>Logged in as</p>
+        <strong>Priya Sharma</strong>
+        <small>Patient ID: #HPA-24018</small>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <div>
+          <h2>Welcome back 👋</h2>
+          <p>Track prescriptions, reminders, and BMI progress from one place.</p>
+        </div>
+        <button class="primary-btn">+ Add Reminder</button>
+      </header>
+
+      <section class="kpi-grid" aria-label="Quick metrics">
+        <article class="kpi-card">
+          <h3>Active Prescriptions</h3>
+          <p class="value">3</p>
+        </article>
+        <article class="kpi-card">
+          <h3>Today's Reminders</h3>
+          <p class="value">5</p>
+        </article>
+        <article class="kpi-card">
+          <h3>Latest BMI</h3>
+          <p class="value">22.4</p>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel" id="reminders">
+          <div class="panel-head">
+            <h3>Medicine Reminder</h3>
+            <span class="chip">Next Dose 08:00 PM</span>
+          </div>
+          <ul class="timeline">
+            <li><strong>08:00 AM</strong> - Vitamin D3 (1 tablet)</li>
+            <li><strong>02:00 PM</strong> - Metformin 500mg</li>
+            <li><strong>08:00 PM</strong> - Metformin 500mg</li>
+          </ul>
+          <button class="secondary-btn">Manage Reminders</button>
+        </article>
+
+        <article class="panel" id="bmi">
+          <div class="panel-head">
+            <h3>BMI Tracker</h3>
+            <span class="chip success">Normal Range</span>
+          </div>
+          <p class="muted">Last updated on 29 April 2026</p>
+          <div class="bmi-bar" aria-label="BMI visual range">
+            <span class="marker" style="left: 56%;"></span>
+          </div>
+          <div class="bmi-legend">
+            <small>Underweight</small>
+            <small>Normal</small>
+            <small>Overweight</small>
+          </div>
+          <button class="secondary-btn">Update BMI</button>
+        </article>
+      </section>
+
+      <section class="table-panel" id="prescriptions">
+        <h3>Prescription Snapshot</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Medicine</th>
+              <th>Dosage</th>
+              <th>Frequency</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Metformin</td>
+              <td>500mg</td>
+              <td>2x/day</td>
+              <td><span class="badge">Active</span></td>
+            </tr>
+            <tr>
+              <td>Vitamin D3</td>
+              <td>1000 IU</td>
+              <td>1x/day</td>
+              <td><span class="badge">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
